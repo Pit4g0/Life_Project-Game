@@ -1,0 +1,226 @@
+[+] Containers:
+ |- [+] Container: /Game/Levels/Testing
+ |   |- [+] ActorDescs:
+ |   |   |- Guid:02DC7B5849636C52568288A8A02DE05A NativeClass:/Script/Engine.PlayerStart Name:PlayerStart_UAID_088FC340FF08633902_1185592111 Label:PlayerStart SpatiallyLoaded:false EditorBounds:IsValid=true, Min=(X=-128.000 Y=372.000 Z=6.704), Max=(X=240.000 Y=628.000 Z=262.704) RuntimeBounds:IsValid=true, Min=(X=-40.000 Y=460.000 Z=42.704), Max=(X=40.000 Y=540.000 Z=226.704) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:1234C30548D567F0874D11B6907A6D42 NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_UAID_088FC340FF08263502_1088598152 Label:StaticMeshActor2 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:182C9C324CF1F78202788B8798F44458 BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08FA4502_1985493359 Label:BP_Obstacle9 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=462.500 Y=262.500 Z=0.000), Max=(X=537.500 Y=337.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=462.500 Y=262.500 Z=0.000), Max=(X=537.500 Y=337.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:1B5484CA4C312B055E279A82A69E98B7 BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08FE4502_1673904069 Label:BP_Obstacle10 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=362.500 Y=762.500 Z=0.000), Max=(X=437.500 Y=837.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=362.500 Y=762.500 Z=0.000), Max=(X=437.500 Y=837.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:1D3D26F04B6DC10BEFB5B69E5CF914C8 NativeClass:/Script/Engine.VolumetricCloud Name:VolumetricCloud_UAID_A85E45CFE40401D200_1470381760 Label:VolumetricCloud SpatiallyLoaded:false EditorBounds:IsValid=true, Min=(X=-400.000 Y=0.000 Z=200.000), Max=(X=-400.000 Y=0.000 Z=200.000) RuntimeBounds:IsValid=true, Min=(X=-400.000 Y=0.000 Z=200.000), Max=(X=-400.000 Y=0.000 Z=200.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false FolderPath:Lighting FolderGuid:B7E9BD5B45A652654791988DEF54CCEB
+ |   |   |- Guid:1DE8D7AC4103A2EABA11649C7FCF8ACA NativeClass:/Script/Engine.SkyLight Name:SkyLight_UAID_A85E45CFE40401D200_1470380759 Label:SkyLight SpatiallyLoaded:false EditorBounds:IsValid=true, Min=(X=-400.000 Y=0.000 Z=100.000), Max=(X=-400.000 Y=0.000 Z=100.000) RuntimeBounds:IsValid=true, Min=(X=-400.000 Y=0.000 Z=100.000), Max=(X=-400.000 Y=0.000 Z=100.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false FolderPath:Lighting FolderGuid:B7E9BD5B45A652654791988DEF54CCEB
+ |   |   |- Guid:218E3B124735712D7EF272B4FB8E7FF6 NativeClass:/Script/Landscape.Landscape Name:Landscape_UAID_A85E45CFE404FBD100_1221515703 Label:Landscape SpatiallyLoaded:false EditorBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=252.000 Y=252.000 Z=252.000) RuntimeBounds:IsValid=true, Min=(X=-100800.000 Y=-100800.000 Z=100.000), Max=(X=-100800.000 Y=-100800.000 Z=100.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:280DB2FA4BB945BA8F0B65BCFE945F4C NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_UAID_088FC340FF08602E02_1838530967 Label:Plane SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=-1800.000 Y=-2000.000 Z=30.000), Max=(X=3200.000 Y=3000.000 Z=30.000) RuntimeBounds:IsValid=true, Min=(X=-1800.000 Y=-2000.000 Z=30.000), Max=(X=3200.000 Y=3000.000 Z=30.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:true ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:2CE12F874AA39D020A0F4BA5739BD305 NativeClass:/Script/Engine.SkyAtmosphere Name:SkyAtmosphere_UAID_A85E45CFE40401D200_1470382762 Label:SkyAtmosphere SpatiallyLoaded:false EditorBounds:IsValid=true, Min=(X=-400.000 Y=0.000 Z=300.000), Max=(X=-400.000 Y=0.000 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=-400.000 Y=0.000 Z=300.000), Max=(X=-400.000 Y=0.000 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false FolderPath:Lighting FolderGuid:B7E9BD5B45A652654791988DEF54CCEB
+ |   |   |- Guid:35BCB58845227708DACF51AF63381435 BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08F34502_1415756130 Label:BP_Obstacle8 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=462.500 Y=562.500 Z=0.000), Max=(X=537.500 Y=637.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=462.500 Y=562.500 Z=0.000), Max=(X=537.500 Y=637.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:4260527349B6F8B8FE959BB71EC53713 NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_UAID_088FC340FF08263502_1090354153 Label:StaticMeshActor3 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:51D3972F457FABAC096B5FBF1AF170EA BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08F14502_1907529775 Label:BP_Obstacle5 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=562.500 Y=562.500 Z=0.000), Max=(X=637.500 Y=637.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=562.500 Y=562.500 Z=0.000), Max=(X=637.500 Y=637.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:5368FABB47D6D9580DAECA8B0417BF92 NativeClass:/Script/Engine.WorldDataLayers Name:WorldDataLayers Label:WorldDataLayers-1 SpatiallyLoaded:false EditorBounds:IsValid=false, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeBounds:IsValid=false, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:true
+ |   |   |- Guid:539C46C44868F71F33F6B48A51A244EE BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Grid_Generator.BP_Grid_Generator_C NativeClass:/Script/Engine.Actor Name:BP_Grid_Generator_C_UAID_088FC340FF08703502_1436314175 Label:BP_Grid_Generator SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=-47.500 Y=-47.500 Z=79.550), Max=(X=947.500 Y=947.500 Z=80.000) RuntimeBounds:IsValid=true, Min=(X=-47.500 Y=-47.500 Z=79.550), Max=(X=947.500 Y=947.500 Z=79.550) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:6641D57441ACC01C354108BC7A451C0F BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08654502_1943236135 Label:BP_Obstacle4 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=762.500 Y=462.500 Z=0.000), Max=(X=837.500 Y=537.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=762.500 Y=462.500 Z=0.000), Max=(X=837.500 Y=537.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:78E4838C47F1D8BB7EE5EF8413F8D064 NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_UAID_088FC340FF08263502_1094087154 Label:StaticMeshActor4 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:81927A4F4846617F4E071E8165072CCA BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08FE4502_1819271070 Label:BP_Obstacle11 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=362.500 Y=162.500 Z=0.000), Max=(X=437.500 Y=237.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=362.500 Y=162.500 Z=0.000), Max=(X=437.500 Y=237.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:AAAC6B5742760A58C2206DB37E44683C NativeClass:/Script/Engine.DirectionalLight Name:DirectionalLight_UAID_A85E45CFE40401D200_1470382761 Label:DirectionalLight SpatiallyLoaded:false EditorBounds:IsValid=false, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeBounds:IsValid=false, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:true FolderPath:Lighting FolderGuid:B7E9BD5B45A652654791988DEF54CCEB
+ |   |   |- Guid:B9D4D1CA4976684F8733EB9946E0F49C BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08DB4102_1222304679 Label:BP_Obstacle2 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=662.500 Y=462.500 Z=0.000), Max=(X=737.500 Y=537.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=662.500 Y=462.500 Z=0.000), Max=(X=737.500 Y=537.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:BF853F924F66B5C4E6ADC88B001237E0 BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08F34502_1304815129 Label:BP_Obstacle7 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=562.500 Y=362.500 Z=0.000), Max=(X=637.500 Y=437.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=562.500 Y=362.500 Z=0.000), Max=(X=637.500 Y=437.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:CB9DB8AE40A8E4DC56485F8AAF3FC71F BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08F14502_1967117776 Label:BP_Obstacle6 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=-37.500 Y=562.500 Z=0.000), Max=(X=37.500 Y=637.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=-37.500 Y=562.500 Z=0.000), Max=(X=37.500 Y=637.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:D3441C15426B60CEF751BAB6C16924B9 NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_UAID_088FC340FF08263502_1087673151 Label:StaticMeshActor SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- Guid:D3FB7383421AAEFD3DB6F8B1E415A9FE NativeClass:/Script/Engine.ExponentialHeightFog Name:ExponentialHeightFog_UAID_A85E45CFE40401D200_1470382763 Label:ExponentialHeightFog SpatiallyLoaded:false EditorBounds:IsValid=true, Min=(X=-5600.000 Y=-50.000 Z=-6850.000), Max=(X=-5600.000 Y=-50.000 Z=-6850.000) RuntimeBounds:IsValid=true, Min=(X=-5600.000 Y=-50.000 Z=-6850.000), Max=(X=-5600.000 Y=-50.000 Z=-6850.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false FolderPath:Lighting FolderGuid:B7E9BD5B45A652654791988DEF54CCEB
+ |   |   |- Guid:D84B7BD448ADF000FDBF1BB63199EA63 NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_UAID_088FC340FF08DB4102_1122172684 Label:StaticMeshActor5 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=300.000 Y=100.000 Z=100.000), Max=(X=300.000 Y=100.000 Z=100.000) RuntimeBounds:IsValid=true, Min=(X=300.000 Y=100.000 Z=100.000), Max=(X=300.000 Y=100.000 Z=100.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |- [+] Clusters:
+ |   |   |- [+] [  0]
+ |   |   |   |- Guid:02DC7B5849636C52568288A8A02DE05A NativeClass:/Script/Engine.PlayerStart Name:PlayerStart_UAID_088FC340FF08633902_1185592111 Label:PlayerStart SpatiallyLoaded:false EditorBounds:IsValid=true, Min=(X=-128.000 Y=372.000 Z=6.704), Max=(X=240.000 Y=628.000 Z=262.704) RuntimeBounds:IsValid=true, Min=(X=-40.000 Y=460.000 Z=42.704), Max=(X=40.000 Y=540.000 Z=226.704) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [  1]
+ |   |   |   |- Guid:1234C30548D567F0874D11B6907A6D42 NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_UAID_088FC340FF08263502_1088598152 Label:StaticMeshActor2 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [  2]
+ |   |   |   |- Guid:182C9C324CF1F78202788B8798F44458 BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08FA4502_1985493359 Label:BP_Obstacle9 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=462.500 Y=262.500 Z=0.000), Max=(X=537.500 Y=337.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=462.500 Y=262.500 Z=0.000), Max=(X=537.500 Y=337.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [  3]
+ |   |   |   |- Guid:1B5484CA4C312B055E279A82A69E98B7 BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08FE4502_1673904069 Label:BP_Obstacle10 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=362.500 Y=762.500 Z=0.000), Max=(X=437.500 Y=837.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=362.500 Y=762.500 Z=0.000), Max=(X=437.500 Y=837.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [  4]
+ |   |   |   |- Guid:1D3D26F04B6DC10BEFB5B69E5CF914C8 NativeClass:/Script/Engine.VolumetricCloud Name:VolumetricCloud_UAID_A85E45CFE40401D200_1470381760 Label:VolumetricCloud SpatiallyLoaded:false EditorBounds:IsValid=true, Min=(X=-400.000 Y=0.000 Z=200.000), Max=(X=-400.000 Y=0.000 Z=200.000) RuntimeBounds:IsValid=true, Min=(X=-400.000 Y=0.000 Z=200.000), Max=(X=-400.000 Y=0.000 Z=200.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false FolderPath:Lighting FolderGuid:B7E9BD5B45A652654791988DEF54CCEB
+ |   |   |- [+] [  5]
+ |   |   |   |- Guid:1DE8D7AC4103A2EABA11649C7FCF8ACA NativeClass:/Script/Engine.SkyLight Name:SkyLight_UAID_A85E45CFE40401D200_1470380759 Label:SkyLight SpatiallyLoaded:false EditorBounds:IsValid=true, Min=(X=-400.000 Y=0.000 Z=100.000), Max=(X=-400.000 Y=0.000 Z=100.000) RuntimeBounds:IsValid=true, Min=(X=-400.000 Y=0.000 Z=100.000), Max=(X=-400.000 Y=0.000 Z=100.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false FolderPath:Lighting FolderGuid:B7E9BD5B45A652654791988DEF54CCEB
+ |   |   |- [+] [  6]
+ |   |   |   |- Guid:218E3B124735712D7EF272B4FB8E7FF6 NativeClass:/Script/Landscape.Landscape Name:Landscape_UAID_A85E45CFE404FBD100_1221515703 Label:Landscape SpatiallyLoaded:false EditorBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=252.000 Y=252.000 Z=252.000) RuntimeBounds:IsValid=true, Min=(X=-100800.000 Y=-100800.000 Z=100.000), Max=(X=-100800.000 Y=-100800.000 Z=100.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [  7]
+ |   |   |   |- Guid:280DB2FA4BB945BA8F0B65BCFE945F4C NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_UAID_088FC340FF08602E02_1838530967 Label:Plane SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=-1800.000 Y=-2000.000 Z=30.000), Max=(X=3200.000 Y=3000.000 Z=30.000) RuntimeBounds:IsValid=true, Min=(X=-1800.000 Y=-2000.000 Z=30.000), Max=(X=3200.000 Y=3000.000 Z=30.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:true ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [  8]
+ |   |   |   |- Guid:2CE12F874AA39D020A0F4BA5739BD305 NativeClass:/Script/Engine.SkyAtmosphere Name:SkyAtmosphere_UAID_A85E45CFE40401D200_1470382762 Label:SkyAtmosphere SpatiallyLoaded:false EditorBounds:IsValid=true, Min=(X=-400.000 Y=0.000 Z=300.000), Max=(X=-400.000 Y=0.000 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=-400.000 Y=0.000 Z=300.000), Max=(X=-400.000 Y=0.000 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false FolderPath:Lighting FolderGuid:B7E9BD5B45A652654791988DEF54CCEB
+ |   |   |- [+] [  9]
+ |   |   |   |- Guid:35BCB58845227708DACF51AF63381435 BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08F34502_1415756130 Label:BP_Obstacle8 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=462.500 Y=562.500 Z=0.000), Max=(X=537.500 Y=637.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=462.500 Y=562.500 Z=0.000), Max=(X=537.500 Y=637.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [ 10]
+ |   |   |   |- Guid:4260527349B6F8B8FE959BB71EC53713 NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_UAID_088FC340FF08263502_1090354153 Label:StaticMeshActor3 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [ 11]
+ |   |   |   |- Guid:51D3972F457FABAC096B5FBF1AF170EA BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08F14502_1907529775 Label:BP_Obstacle5 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=562.500 Y=562.500 Z=0.000), Max=(X=637.500 Y=637.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=562.500 Y=562.500 Z=0.000), Max=(X=637.500 Y=637.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [ 12]
+ |   |   |   |- Guid:5368FABB47D6D9580DAECA8B0417BF92 NativeClass:/Script/Engine.WorldDataLayers Name:WorldDataLayers Label:WorldDataLayers-1 SpatiallyLoaded:false EditorBounds:IsValid=false, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeBounds:IsValid=false, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:true
+ |   |   |- [+] [ 13]
+ |   |   |   |- Guid:539C46C44868F71F33F6B48A51A244EE BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Grid_Generator.BP_Grid_Generator_C NativeClass:/Script/Engine.Actor Name:BP_Grid_Generator_C_UAID_088FC340FF08703502_1436314175 Label:BP_Grid_Generator SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=-47.500 Y=-47.500 Z=79.550), Max=(X=947.500 Y=947.500 Z=80.000) RuntimeBounds:IsValid=true, Min=(X=-47.500 Y=-47.500 Z=79.550), Max=(X=947.500 Y=947.500 Z=79.550) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [ 14]
+ |   |   |   |- Guid:6641D57441ACC01C354108BC7A451C0F BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08654502_1943236135 Label:BP_Obstacle4 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=762.500 Y=462.500 Z=0.000), Max=(X=837.500 Y=537.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=762.500 Y=462.500 Z=0.000), Max=(X=837.500 Y=537.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [ 15]
+ |   |   |   |- Guid:78E4838C47F1D8BB7EE5EF8413F8D064 NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_UAID_088FC340FF08263502_1094087154 Label:StaticMeshActor4 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [ 16]
+ |   |   |   |- Guid:81927A4F4846617F4E071E8165072CCA BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08FE4502_1819271070 Label:BP_Obstacle11 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=362.500 Y=162.500 Z=0.000), Max=(X=437.500 Y=237.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=362.500 Y=162.500 Z=0.000), Max=(X=437.500 Y=237.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [ 17]
+ |   |   |   |- Guid:AAAC6B5742760A58C2206DB37E44683C NativeClass:/Script/Engine.DirectionalLight Name:DirectionalLight_UAID_A85E45CFE40401D200_1470382761 Label:DirectionalLight SpatiallyLoaded:false EditorBounds:IsValid=false, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeBounds:IsValid=false, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:true FolderPath:Lighting FolderGuid:B7E9BD5B45A652654791988DEF54CCEB
+ |   |   |- [+] [ 18]
+ |   |   |   |- Guid:B9D4D1CA4976684F8733EB9946E0F49C BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08DB4102_1222304679 Label:BP_Obstacle2 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=662.500 Y=462.500 Z=0.000), Max=(X=737.500 Y=537.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=662.500 Y=462.500 Z=0.000), Max=(X=737.500 Y=537.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [ 19]
+ |   |   |   |- Guid:BF853F924F66B5C4E6ADC88B001237E0 BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08F34502_1304815129 Label:BP_Obstacle7 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=562.500 Y=362.500 Z=0.000), Max=(X=637.500 Y=437.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=562.500 Y=362.500 Z=0.000), Max=(X=637.500 Y=437.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [ 20]
+ |   |   |   |- Guid:CB9DB8AE40A8E4DC56485F8AAF3FC71F BaseClass:/Game/Gameplay_Related/Grid_Related/BP_Obstacle.BP_Obstacle_C NativeClass:/Script/Engine.Actor Name:BP_Obstacle_C_UAID_088FC340FF08F14502_1967117776 Label:BP_Obstacle6 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=-37.500 Y=562.500 Z=0.000), Max=(X=37.500 Y=637.500 Z=300.000) RuntimeBounds:IsValid=true, Min=(X=-37.500 Y=562.500 Z=0.000), Max=(X=37.500 Y=637.500 Z=300.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [ 21]
+ |   |   |   |- Guid:D3441C15426B60CEF751BAB6C16924B9 NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_UAID_088FC340FF08263502_1087673151 Label:StaticMeshActor SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeBounds:IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=0.000 Y=0.000 Z=0.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |   |   |- [+] [ 22]
+ |   |   |   |- Guid:D3FB7383421AAEFD3DB6F8B1E415A9FE NativeClass:/Script/Engine.ExponentialHeightFog Name:ExponentialHeightFog_UAID_A85E45CFE40401D200_1470382763 Label:ExponentialHeightFog SpatiallyLoaded:false EditorBounds:IsValid=true, Min=(X=-5600.000 Y=-50.000 Z=-6850.000), Max=(X=-5600.000 Y=-50.000 Z=-6850.000) RuntimeBounds:IsValid=true, Min=(X=-5600.000 Y=-50.000 Z=-6850.000), Max=(X=-5600.000 Y=-50.000 Z=-6850.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false FolderPath:Lighting FolderGuid:B7E9BD5B45A652654791988DEF54CCEB
+ |   |   |- [+] [ 23]
+ |   |   |   |- Guid:D84B7BD448ADF000FDBF1BB63199EA63 NativeClass:/Script/Engine.StaticMeshActor Name:StaticMeshActor_UAID_088FC340FF08DB4102_1122172684 Label:StaticMeshActor5 SpatiallyLoaded:true EditorBounds:IsValid=true, Min=(X=300.000 Y=100.000 Z=100.000), Max=(X=300.000 Y=100.000 Z=100.000) RuntimeBounds:IsValid=true, Min=(X=300.000 Y=100.000 Z=100.000), Max=(X=300.000 Y=100.000 Z=100.000) RuntimeGrid:None EditorOnly:false RuntimeOnly:false HLODRelevant:false ListedInSceneOutliner:true IsMainWorldOnly:false
+ |- ContainerInstances:
+ |- [+] MainContainer:
+ |   |-        ID: 00000000000000000000000000000000
+ |   |-  ParentID: 00000000000000000000000000000000
+ |   |-    Bounds: IsValid=true, Min=(X=-1800.000 Y=-2000.000 Z=0.000), Max=(X=3200.000 Y=3000.000 Z=300.000)
+ |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |   |- Container: /Game/Levels/Testing
+----------------------------------------------------------------------------------------------------------------
+Testing - Persistent Level
+----------------------------------------------------------------------------------------------------------------
+[+] Content of Testing Persistent Level
+ |- Always loaded Actor Count: 8 
+ |- Actor Path: /Game/Levels/Testing.Testing:PersistentLevel.DirectionalLight_UAID_A85E45CFE40401D200_1470382761
+ |- Actor Package: /Game/__ExternalActors__/Levels/Testing/1/EP/5BMIIE9K138RBOQFQMXXGK
+ |- Actor Path: /Game/Levels/Testing.Testing:PersistentLevel.ExponentialHeightFog_UAID_A85E45CFE40401D200_1470382763
+ |- Actor Package: /Game/__ExternalActors__/Levels/Testing/A/RG/GST4ICX5B1X171MLVA4XCR
+ |- Actor Path: /Game/Levels/Testing.Testing:PersistentLevel.Landscape_UAID_A85E45CFE404FBD100_1221515703
+ |- Actor Package: /Game/__ExternalActors__/Levels/Testing/D/9I/W7NTT898HZCV8IU4P26TC1
+ |- Actor Path: /Game/Levels/Testing.Testing:PersistentLevel.PlayerStart_UAID_088FC340FF08633902_1185592111
+ |- Actor Package: /Game/__ExternalActors__/Levels/Testing/4/0T/1RWSOSLHIJCKTVAALQTAE4
+ |- Actor Path: /Game/Levels/Testing.Testing:PersistentLevel.SkyAtmosphere_UAID_A85E45CFE40401D200_1470382762
+ |- Actor Package: /Game/__ExternalActors__/Levels/Testing/0/DW/ZGPNLB95CAM45BIAWWLRKE
+ |- Actor Path: /Game/Levels/Testing.Testing:PersistentLevel.SkyLight_UAID_A85E45CFE40401D200_1470380759
+ |- Actor Package: /Game/__ExternalActors__/Levels/Testing/8/KC/1LWBYAJZEKNQHJAT3P9SV0
+ |- Actor Path: /Game/Levels/Testing.Testing:PersistentLevel.VolumetricCloud_UAID_A85E45CFE40401D200_1470381760
+ |- Actor Package: /Game/__ExternalActors__/Levels/Testing/1/4H/AJ41XIXW8YL4ZQNQM9BRZE
+ |- Actor Path: /Game/Levels/Testing.Testing:PersistentLevel.WorldDataLayers
+ |- Actor Package: /Game/__ExternalActors__/Levels/Testing/C/OK/C28578SDZ0DQU2BOKZZMHH
+
+----------------------------------------------------------------------------------------------------------------
+Testing - Runtime Hash Set
+----------------------------------------------------------------------------------------------------------------
+[+] Content of Cell Testing_MainGrid_L0_X0_Y0_Z0 (6PRWMYLIMKEAN1RQYKPN9ZL5M)
+ |- Actor Count: 16
+ |- Content Bounds: IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=3200.000 Y=3000.000 Z=300.000)
+ |- Cell Bounds: IsValid=true, Min=(X=0.000 Y=0.000 Z=0.000), Max=(X=25200.000 Y=25200.000 Z=25200.000)
+ |- Is 2D: False
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.StaticMeshActor_UAID_088FC340FF08263502_1088598152
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/0/4N/0I4FMSAR78SA7DHDP6QNLD
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: 1234C30548D567F0874D11B6907A6D42
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.BP_Obstacle_C_UAID_088FC340FF08FA4502_1985493359
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/C/LN/XLHG9YSLLP3X0Q3UMUNFZ1
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: 182C9C324CF1F78202788B8798F44458
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.BP_Obstacle_C_UAID_088FC340FF08FE4502_1673904069
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/3/S0/N81KDZRQTFX6FRZB6XXTYH
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: 1B5484CA4C312B055E279A82A69E98B7
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.StaticMeshActor_UAID_088FC340FF08602E02_1838530967
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/8/V0/8OCFH7XDCZIBP2ND9GXE5L
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: 280DB2FA4BB945BA8F0B65BCFE945F4C
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.BP_Obstacle_C_UAID_088FC340FF08F34502_1415756130
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/1/FY/LQIKV38TF2TY2ET3ZQVLZX
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: 35BCB58845227708DACF51AF63381435
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.StaticMeshActor_UAID_088FC340FF08263502_1090354153
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/B/K2/QPO44LZVCF70HMPZZTZK11
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: 4260527349B6F8B8FE959BB71EC53713
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.BP_Obstacle_C_UAID_088FC340FF08F14502_1907529775
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/0/N9/EUD520OTCXBV7TC7FC4HAF
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: 51D3972F457FABAC096B5FBF1AF170EA
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.BP_Grid_Generator_C_UAID_088FC340FF08703502_1436314175
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/9/PA/2IJB872GQEV80QR63603A0
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: 539C46C44868F71F33F6B48A51A244EE
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.BP_Obstacle_C_UAID_088FC340FF08654502_1943236135
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/B/4X/7TCWLGPEQ859SR3GSIV305
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: 6641D57441ACC01C354108BC7A451C0F
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.StaticMeshActor_UAID_088FC340FF08263502_1094087154
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/1/HX/YL2D3YL8JSRVXLDMCFEDT5
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: 78E4838C47F1D8BB7EE5EF8413F8D064
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.BP_Obstacle_C_UAID_088FC340FF08FE4502_1819271070
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/1/SE/PBDJA73M0H05J0D1NUKSSF
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: 81927A4F4846617F4E071E8165072CCA
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.BP_Obstacle_C_UAID_088FC340FF08DB4102_1222304679
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/A/KD/R1RAIP3JHN5WAQV6UJQC8P
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: B9D4D1CA4976684F8733EB9946E0F49C
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.BP_Obstacle_C_UAID_088FC340FF08F34502_1304815129
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/7/65/RKE5DFCVF3LB3Y1VF5WAVT
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: BF853F924F66B5C4E6ADC88B001237E0
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.BP_Obstacle_C_UAID_088FC340FF08F14502_1967117776
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/7/7E/KU2AT5LBO23A4HTUX7S0HR
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: CB9DB8AE40A8E4DC56485F8AAF3FC71F
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.StaticMeshActor_UAID_088FC340FF08263502_1087673151
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/E/F2/UO25M02I1U215YTU4Q35KM
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: D3441C15426B60CEF751BAB6C16924B9
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+ |- [+] /Game/Levels/Testing.Testing:PersistentLevel.StaticMeshActor_UAID_088FC340FF08DB4102_1122172684
+ |   |-         Package: /Game/__ExternalActors__/Levels/Testing/B/EG/9SF448GER46QFKOX0SJPKV
+ |   |-     Editor Only: 0
+ |   |-   Instance Guid: D84B7BD448ADF000FDBF1BB63199EA63
+ |   |- [+] Container:
+ |   |   |-        ID: 00000000000000000000000000000000
+ |   |   |- Transform: 0.000000,0.000000,0.000000|0.000000,0.000000,-0.000000|1.000000,1.000000,1.000000
+
