@@ -1,0 +1,5 @@
+[4188:15120:0211/191930.679:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[4188:15120:0211/191930.751:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[15688:15480:0211/191935.057:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-4F98AE750E08A979A6552AB385A19C6F will be ignored
+[4188:15120:0211/191940.229:ERROR:device_event_log_impl.cc(196)] [19:19:40.213] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[4188:15120:0211/193908.859:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
